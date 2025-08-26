@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>id:   <%=data.id%></h2>
+    <h2>email:    <%=data.email%></h2>
+    <form method="post" action="/users/<%=data.id%>/edit?_method=PATCH">
+        <input type="password" name="password" placeholder="enter the password">
+        <input name="username" placeholder="enter new username">
+        <button>Submit</button>
+    </form>
+</body>
+</html>
